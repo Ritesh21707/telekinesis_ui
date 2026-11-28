@@ -1,0 +1,1 @@
+# Placeholder for future features (volume, media control)
